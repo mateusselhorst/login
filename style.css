@@ -1,0 +1,50 @@
+ body {
+     font-family: Arial, sans-serif;
+ }
+
+ .card {
+     max-width: 400px;
+     margin: 40px auto;
+ }
+
+ input {
+     width: 100%;
+     padding: 8px;
+     margin: 6px 0;
+ }
+
+ button {
+     padding: 8px 12px;
+     background-color: #4CAF50;
+ }
+
+ .msg {
+     color: rgb(255, 0, 0)
+ }
+
+ h3 {
+    text-align: center;
+ }
+
+  h2 {
+    text-align: center;
+ }
+
+  h4 {
+    text-align: center;
+ }
+
+ .sair {
+    text-align: center;
+ }
+
+ .aulas {
+    display: flex;
+    justify-content: space-between;
+ }
+
+ .dentro{
+      border: 1px solid #ccc;
+      padding: 20px;
+      border-radius: 6px
+ }
